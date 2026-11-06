@@ -1,0 +1,9 @@
+window,model,AUC_PR,n
+concurrent,RF,0.6553480377766565,1134
+concurrent,GB,0.7863339425364759,1134
+concurrent,LR,0.701546402993101,1134
+concurrent,thr_LWA4_maxabs,0.6478983065424035,1134
+preceding_disjoint,RF,0.6685346640516506,1134
+preceding_disjoint,GB,0.5643108312902848,1134
+preceding_disjoint,LR,0.6387500191430682,1134
+preceding_disjoint,thr_LWA4_maxabs,0.6513237481884825,1134
